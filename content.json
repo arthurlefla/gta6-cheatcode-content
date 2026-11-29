@@ -1,5 +1,5 @@
 {
-  "genere": "2026-11-27T15:53:14.277Z",
+  "genere": "2026-11-29T13:14:05.581Z",
   "codes": [
     {
       "id": "code-joueur-250000",
@@ -2135,13 +2135,13 @@
       "region": "histoire",
       "zone": "",
       "description": "Mission 62 sur 91 · EN : « Company Cars »",
-      "indice": "Parle à Santino dans le hall du Y Hotel : il mentionne la voiture arrangée par Valentina. Direction Status Auto Imports à Bayside, demande Rob et choisis tes véhicules — prends au moins la Comet S2, la plus rapide du lot. Les sources divergent sur l’ordre exact des étapes.",
+      "indice": "Parle à Santino dans le hall du Y Hotel : il mentionne la voiture arrangée par Valentina. Direction Status Auto Imports à Bayside, demande Rob et choisis tes véhicules — prends au moins la Comet S2, la plus rapide du lot. Les sources divergent sur l’ordre exact des étapes. Finir la mission débloque la vente et l’immatriculation des véhicules volés — et la toute première immatriculation est gratuite : ne la gaspille pas sur un véhicule bon marché (un quad à 750 $ coûte ensuite 4 650 $ à immatriculer). Ne touche jamais « Vendre » sur ta propre voiture.",
       "chapitre": 4,
       "spoiler": false,
       "verifie": false,
       "titre_en": "Company Cars",
       "description_en": "Mission 62 of 91.",
-      "indice_en": "Talk to Santino in the Y Hotel lobby: he mentions the car Valentina arranged. Head to Status Auto Imports in Bayside, ask for Rob and pick your vehicles — at least grab the Comet S2, the fastest one there. Sources differ on the exact step order."
+      "indice_en": "Talk to Santino in the Y Hotel lobby: he mentions the car Valentina arranged. Head to Status Auto Imports in Bayside, ask for Rob and pick your vehicles — at least grab the Comet S2, the fastest one there. Sources differ on the exact step order. Finishing the mission unlocks selling and registering stolen vehicles — and your very first registration is free: don’t waste it on a cheap ride (a $750 quad costs $4,650 to register afterwards). Never press Sell on your own car."
     },
     {
       "id": "mission-063-lawyer-up",
@@ -2569,13 +2569,13 @@
       "region": "histoire",
       "zone": "",
       "description": "Mission 91 sur 91 · EN : « The End of the Road »",
-      "indice": "Environ 25 minutes sans aucun arrêt boutique : fais le plein d’armure et de grenades avant de partir (une source dit à la marina de Brian). Le choix final arrive au barrage sur le pont : « Swim for It » ou « No Surrender » (ce dernier tue Jason et Lucia). Garde une sauvegarde avant le chapitre 5 et une juste avant la mission ; les sources divergent sur la possibilité de retenter la finale après les crédits.",
+      "indice": "Prévois au moins 15 000 $ sur le compte courant (pas l’épargne) : la mission les exige pour se lancer. Environ 25 minutes sans aucun arrêt boutique : fais le plein d’armure et de grenades avant de partir (une source dit à la marina de Brian). Le choix final arrive au barrage sur le pont : « Swim for It » ou « No Surrender » (ce dernier tue Jason et Lucia). Garde une sauvegarde avant le chapitre 5 et une juste avant la mission ; les sources divergent sur la possibilité de retenter la finale après les crédits.",
       "chapitre": 5,
       "spoiler": true,
       "verifie": false,
       "titre_en": "The End of the Road",
       "description_en": "Mission 91 of 91.",
-      "indice_en": "About 25 minutes with no shop stop: stock up on body armor and grenades beforehand (one source says at Brian’s marina). The final choice comes at the bridge roadblock: “Swim for It” or “No Surrender” (the latter kills Jason and Lucia). Keep a save from before Chapter 5 and one right before the mission; sources disagree on whether the finale can be retried after the credits."
+      "indice_en": "Have at least $15,000 in checking (not savings): the mission requires it to start. About 25 minutes with no shop stop: stock up on body armor and grenades beforehand (one source says at Brian’s marina). The final choice comes at the bridge roadblock: “Swim for It” or “No Surrender” (the latter kills Jason and Lucia). Keep a save from before Chapter 5 and one right before the mission; sources disagree on whether the finale can be retried after the credits."
     },
     {
       "id": "mission-opt-c1-get-shirley-s-rum",
@@ -5819,13 +5819,14 @@
       "titre_en": "Arthur Morgan’s hat",
       "type": "easter_egg",
       "region": "leonida",
-      "zone": "Zone de départ du jeu (emplacement exact non précisé)",
-      "zone_en": "Game’s starting area (exact spot unspecified)",
-      "description": "Un « Genuine Cowboy Hat » brun à la forme et au nœud de bande en cuir caractéristiques d’Arthur Morgan (RDR2) traîne dans la zone de départ du jeu — mais impossible de le ramasser gratuitement : il faut l’acheter (35 $ selon une source). Clin d’œil assumé par les fans, jamais confirmé officiellement par Rockstar.",
-      "description_en": "A brown “Genuine Cowboy Hat” with Arthur Morgan’s (RDR2) distinctive brim shape and leather-band knot sits in the game’s starting area — but it can’t be grabbed for free: you have to buy it ($35 per one source). Widely read as a deliberate nod, never officially confirmed by Rockstar.",
-      "indice": "",
+      "zone": "Sud de Port Gellhorn — vide-grenier (yard sale)",
+      "zone_en": "South Port Gellhorn — yard sale",
+      "description": "Un « Genuine Cowboy Hat » brun à la forme et au nœud de bande en cuir caractéristiques d’Arthur Morgan (RDR2), vendu lors d’un vide-grenier au sud de Port Gellhorn : il est posé sur le canapé, à côté d’un étui de guitare — facile à rater. 5 $ selon les joueurs (une source plus ancienne disait 35 $). Clin d’œil assumé par les fans, jamais confirmé officiellement par Rockstar.",
+      "description_en": "A brown “Genuine Cowboy Hat” with Arthur Morgan’s (RDR2) distinctive brim shape and leather-band knot, sold at a yard sale in south Port Gellhorn: it sits on the sofa next to a guitar case — easy to miss. $5 per players (an older source said $35). Widely read as a deliberate nod, never officially confirmed by Rockstar.",
+      "indice": "Cherche l’événement vide-grenier au sud de Port Gellhorn et inspecte le canapé près de l’étui de guitare.",
       "spoiler": false,
-      "verifie": false
+      "verifie": false,
+      "indice_en": "Look for the yard-sale event in south Port Gellhorn and check the sofa by the guitar case."
     },
     {
       "id": "check-egg-the-belville-simulation-house",
@@ -37032,6 +37033,20 @@
     }
   ],
   "nouveautes": [
+    {
+      "date": "2026-11-29",
+      "titre": "Finale : 15 000 $ exigés sur le compte courant",
+      "titre_en": "Finale: $15,000 required in checking",
+      "texte": "La dernière mission ne se lance qu’avec 15 000 $ sur le compte courant (l’épargne ne compte pas). Fais une sauvegarde avant de passer la porte : pas de replay. Détail sur la fiche de la mission 91.",
+      "texte_en": "The last mission only starts with $15,000 in your checking account (savings don’t count). Make a save before walking through the door: there are no replays. Details on the mission 91 sheet."
+    },
+    {
+      "date": "2026-11-29",
+      "titre": "Immatriculation : la première est gratuite",
+      "titre_en": "Registration: the first one is free",
+      "texte": "Dès que la vente de véhicules est débloquée (mission « Voitures de fonction »), la première immatriculation est offerte — garde-la pour un véhicule cher : un quad à 750 $ coûte ensuite 4 650 $ à immatriculer.",
+      "texte_en": "Once vehicle selling unlocks (the “Company Cars” mission), your first registration is free — save it for an expensive ride: a $750 quad costs $4,650 to register afterwards."
+    },
     {
       "date": "2026-11-27",
       "titre": "La carte passe aux 5 000 points",
