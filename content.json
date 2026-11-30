@@ -1,5 +1,5 @@
 {
-  "genere": "2026-11-29T13:14:05.581Z",
+  "genere": "2026-11-30T00:29:32.893Z",
   "codes": [
     {
       "id": "code-joueur-250000",
@@ -1747,13 +1747,13 @@
       "region": "histoire",
       "zone": "",
       "description": "Mission 36 sur 91 · EN : « Meet the Heders »",
-      "indice": "Dîner avec Brian et Lori, puis direction les docks : avec Lucia, conduis le van jusqu’aux conteneurs et ouvre le bon avec l’outil de découpe (récompense : le Cut-off Tool). Si tu cherches une voiture dans les piles de conteneurs, tu fais fausse route — ce n’est pas elle l’objectif.",
+      "indice": "Au dîner, commande le surf and turf : Lucia le réclame en entrant et ça fait monter la relation. Ensuite direction les docks : avec Lucia, conduis le van jusqu'aux conteneurs et ouvre le bon avec l'outil de découpe (récompense : le Cut-off Tool). Si tu cherches une voiture dans les piles de conteneurs, tu fais fausse route — ce n'est pas elle l'objectif.",
       "chapitre": 3,
       "spoiler": false,
       "verifie": false,
       "titre_en": "Meet the Heders",
       "description_en": "Mission 36 of 91.",
-      "indice_en": "Dinner with Brian and Lori, then the dockyard: as Lucia, drive the van to the containers and open the right one with the cutting tool (reward: the Cut-off Tool). If you’re hunting for a car in the container stacks you’re off track — the car isn’t the point."
+      "indice_en": "At the dinner, order the surf and turf: Lucia asks for it on the way in and it boosts the relationship. Then the dockyard: as Lucia, drive the van to the containers and open the right one with the cutting tool (reward: the Cut-off Tool). If you're hunting for a car in the container stacks you're off track — the car isn't the point."
     },
     {
       "id": "mission-037-dubious-provenance",
@@ -1762,13 +1762,13 @@
       "region": "histoire",
       "zone": "",
       "description": "Mission 37 sur 91 · EN : « Dubious Provenance »",
-      "indice": "Fenêtre de fin limitée selon une source. Épargner Halifax éviterait un malus de profil criminel. À confirmer.",
+      "indice": "Donne-lui la statue : tu reçois la montre d'Halifax et la suite de son histoire. Si tu refuses sans jamais le rappeler, tout disparaît après le chapitre 3. Fenêtre de fin limitée selon une source ; épargner Halifax éviterait un malus de profil criminel. À confirmer.",
       "chapitre": 3,
       "spoiler": false,
       "verifie": false,
       "titre_en": "Dubious Provenance",
       "description_en": "Mission 37 of 91.",
-      "indice_en": "Limited completion window per one source. Sparing Halifax reportedly avoids a Criminal Profile penalty. To be confirmed."
+      "indice_en": "Give him the statue: you get Halifax's watch and the rest of his story. Refuse and never call him back, and it's gone after Chapter 3. Limited completion window per one source; sparing Halifax reportedly avoids a Criminal Profile penalty. To be confirmed."
     },
     {
       "id": "mission-038-mami-knows-best",
@@ -2060,13 +2060,13 @@
       "region": "histoire",
       "zone": "",
       "description": "Mission 57 sur 91 · EN : « Bricked Up »",
-      "indice": "Un objet est à prendre avant de quitter la zone, selon une source. À confirmer.",
+      "indice": "Prends le sac rouge au bout de la table de la première pièce avant de quitter la zone : repartir sans lui coûte 3 500 $ et le bonus Professionnel. À confirmer.",
       "chapitre": 3,
       "spoiler": false,
       "verifie": false,
       "titre_en": "Bricked Up",
       "description_en": "Mission 57 of 91.",
-      "indice_en": "An item must be taken before leaving the area, per one source. To be confirmed."
+      "indice_en": "Grab the red bag at the end of the table in the first room before leaving the area: walk out without it and you lose $3,500 and the Professional bonus. To be confirmed."
     },
     {
       "id": "mission-058-hidden-charges",
@@ -2075,13 +2075,13 @@
       "region": "histoire",
       "zone": "",
       "description": "Mission 58 sur 91 · EN : « Hidden Charges »",
-      "indice": "Tu poses les explosifs qui serviront de diversion pendant le Cartel Heist — tu ne détonnes rien toi-même. Utilise les deux personnages pour te répartir les toits (plus rapide) ; la West Cell Tower est le point à aborder avec le plus de prudence. Une seule source détaillée. Source unique, à confirmer.",
+      "indice": "Tu poses les explosifs qui serviront de diversion pendant le Cartel Heist — tu ne détonnes rien toi-même. Pose les trois charges (les sources divergent : à deux en se répartissant les toits, ou ensemble pour faire monter le lien Jason-Lucia) ; la West Cell Tower est le point à aborder avec le plus de prudence. Les 3 tours posées donnent presque 11 minutes de fenêtre pendant le Cartel Heist. Sources limitées, à confirmer.",
       "chapitre": 3,
       "spoiler": false,
       "verifie": false,
       "titre_en": "Hidden Charges",
       "description_en": "Mission 58 of 91.",
-      "indice_en": "You plant the explosives that will distract emergency services during the Cartel Heist — you never detonate anything yourself. Use both characters to split the rooftops (faster); the West Cell Tower is the spot to approach most carefully. One detailed source. Single source, to be confirmed."
+      "indice_en": "You plant the explosives that will distract emergency services during the Cartel Heist — you never detonate anything yourself. Plant all three charges (sources differ: split the rooftops between both characters, or do them together to boost the Jason-Lucia bond); the West Cell Tower is the spot to approach most carefully. All 3 towers give you almost an 11-minute window in the Cartel Heist. Limited sources, to be confirmed."
     },
     {
       "id": "mission-059-the-cartel-heist",
@@ -5270,6 +5270,22 @@
       "spoiler": false,
       "verifie": false,
       "indice_en": "Kyle texts about a day after “Check Out McKittrick Farm”. The chemicals sit in a white van at the far end of a Leonard County compound whose gang asks $5,000: pay or steal the van — paying is a bad deal per The Click, since the mission only pays $1,000. Kyle’s strawberries unlock afterwards."
+    },
+    {
+      "id": "mission-opt-c3-kyle-s-last-mission",
+      "titre": "Kyle's Last Mission",
+      "titre_en": "Kyle's Last Mission",
+      "type": "mission",
+      "region": "histoire",
+      "zone": "Optionnelle",
+      "zone_en": "Optional",
+      "description": "Mission optionnelle. Recensée par le suivi communautaire, à confirmer.",
+      "description_en": "Optional mission. Listed by community trackers, to be confirmed.",
+      "indice": "Au moment de choisir, range-toi du côté de la police : ça rapporte 5 000 $. Laisser Kyle gagner ne rapporte rien. À confirmer.",
+      "indice_en": "When the choice comes, side with the police: it pays $5,000. Let Kyle win and you walk away with nothing. To be confirmed.",
+      "chapitre": 3,
+      "spoiler": false,
+      "verifie": false
     },
     {
       "id": "mission-opt-c2-impounded-vehicle",
@@ -37033,6 +37049,13 @@
     }
   ],
   "nouveautes": [
+    {
+      "date": "2026-11-30",
+      "titre": "Chapitre 3 : les 7 choix qui rapportent",
+      "titre_en": "Chapter 3: the 7 choices that pay off",
+      "texte": "Pure chez le dealer, la statue d'Halifax, le surf and turf des Heder, la police contre Kyle (5 000 $), dire non au réalisateur, le sac rouge (3 500 $), les 3 tours du Cartel Heist : chaque choix est détaillé sur sa fiche mission.",
+      "texte_en": "Pure at the dealer's, Halifax's statue, surf and turf with the Heders, siding with the police against Kyle ($5,000), saying no to the director, the red bag ($3,500), the 3 Cartel Heist towers: every choice is detailed on its mission sheet."
+    },
     {
       "date": "2026-11-29",
       "titre": "Finale : 15 000 $ exigés sur le compte courant",
