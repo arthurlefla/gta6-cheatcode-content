@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-29T01:43:26.877Z",
+  "genere": "2026-12-29T02:10:24.280Z",
   "codes": [
     {
       "id": "code-joueur-250000",
@@ -2494,14 +2494,15 @@
       "type": "mission",
       "region": "histoire",
       "zone": "",
-      "description": "Mission 33 sur 91 · EN : « Checking Out »",
+      "description": "Mission 33 sur 91 · EN : « Checking Out » ⚠️ Point de non-retour.",
       "indice": "Point de non-retour : la mission clôt le chapitre 2 et tu perds le motel. Prévois 15 000 $ sur le compte courant BuckMe (l’épargne ne compte pas) pour l’objectif « Prepare for Vice City » ; certains guides disent que la mission peut se lancer avant d’avoir toute la somme. Sauvegarde avant. Pendant la fuite, Jason conduit la moto automatiquement : avec Lucia, vise les pneus des voitures de police. Bug signalé : si tu meurs pendant la poursuite, Jason peut disparaître comme objectif. Redémarre alors la mission. Source unique, à confirmer.",
       "chapitre": 2,
       "spoiler": false,
       "verifie": false,
       "titre_en": "Checking Out",
-      "description_en": "Mission 33 of 91.",
-      "indice_en": "Point of no return: the mission closes Chapter 2 and you lose the motel. Have $15,000 in BuckMe checking (savings do not count) for the “Prepare for Vice City” goal; some guides say the mission can start before you have the full amount. Save first. During the escape Jason rides the bike automatically: as Lucia, shoot the police cars’ tires. Reported bug: if you die during the bike chase, Jason can vanish as an objective. Restart the mission to fix it. Single source, to be confirmed."
+      "description_en": "Mission 33 of 91. ⚠️ Point of no return.",
+      "indice_en": "Point of no return: the mission closes Chapter 2 and you lose the motel. Have $15,000 in BuckMe checking (savings do not count) for the “Prepare for Vice City” goal; some guides say the mission can start before you have the full amount. Save first. During the escape Jason rides the bike automatically: as Lucia, shoot the police cars’ tires. Reported bug: if you die during the bike chase, Jason can vanish as an objective. Restart the mission to fix it. Single source, to be confirmed.",
+      "manquable": true
     },
     {
       "id": "mission-034-welcome-to-vice-city",
@@ -2882,14 +2883,15 @@
       "type": "mission",
       "region": "histoire",
       "zone": "",
-      "description": "Mission 59 sur 91 · EN : « The Cartel Heist »",
+      "description": "Mission 59 sur 91 · EN : « The Cartel Heist » ⚠️ Point de non-retour.",
       "indice": "Attends l’appel de Raul (salle du Stockyard) et sauvegarde à part : pas de replay. Chaque tour détruite allonge le chrono (les 3 ≈ 11 min). Hall : attends le signal de Karim, assomme le garde marqué, regroupe tous les clients marqués (salles annexes comprises), priorité à ceux qui filent vers la sortie, ne tire pas sur les otages. Coffre : maintiens les deux gâchettes pour aligner la foreuse ; caméra à fond à droite pour trouver le câble, puis suis-le jusqu’au crochet doré. Butin selon l’évasion (120 à 150 k$ selon les sources).",
       "chapitre": 3,
       "spoiler": false,
       "verifie": false,
       "titre_en": "The Cartel Heist",
-      "description_en": "Mission 59 of 91.",
-      "indice_en": "Wait for Raul’s call (Stockyard planning room) and save in a separate slot: no replay. Each tower you take down extends the clock (all 3 ≈ 11 min). Lobby: wait for Karim’s signal, knock out the marked guard, herd every marked customer (side rooms included), prioritize anyone heading for an exit, don’t shoot hostages. Vault: hold both triggers to align the drill; turn the inspection camera hard right to find the cable, then follow it to the gold hook. Payout depends on the escape ($120-150k per sources)."
+      "description_en": "Mission 59 of 91. ⚠️ Point of no return.",
+      "indice_en": "Wait for Raul’s call (Stockyard planning room) and save in a separate slot: no replay. Each tower you take down extends the clock (all 3 ≈ 11 min). Lobby: wait for Karim’s signal, knock out the marked guard, herd every marked customer (side rooms included), prioritize anyone heading for an exit, don’t shoot hostages. Vault: hold both triggers to align the drill; turn the inspection camera hard right to find the cable, then follow it to the gold hook. Payout depends on the escape ($120-150k per sources).",
+      "manquable": true
     },
     {
       "id": "mission-060-ocean-beach",
@@ -3241,14 +3243,15 @@
       "type": "mission",
       "region": "histoire",
       "zone": "",
-      "description": "Mission 83 sur 91 · EN : « Sunset »",
+      "description": "Mission 83 sur 91 · EN : « Sunset » ⚠️ Point de non-retour.",
       "indice": "Garde une sauvegarde à part avant de récupérer le message. Les jobs de Felipe et de Shayna peuvent disparaître avant Sunset.",
       "chapitre": 4,
       "spoiler": false,
       "verifie": false,
       "titre_en": "Sunset",
-      "description_en": "Mission 83 of 91.",
-      "indice_en": "Keep a separate save before picking up the message. Felipe’s and Shayna’s jobs can disappear before Sunset."
+      "description_en": "Mission 83 of 91. ⚠️ Point of no return.",
+      "indice_en": "Keep a separate save before picking up the message. Felipe’s and Shayna’s jobs can disappear before Sunset.",
+      "manquable": true
     },
     {
       "id": "mission-084-starting-from-zero",
@@ -3346,14 +3349,15 @@
       "type": "mission",
       "region": "histoire",
       "zone": "",
-      "description": "Mission 90 sur 91 · EN : « Protective Custody »",
+      "description": "Mission 90 sur 91 · EN : « Protective Custody » ⚠️ Point de non-retour.",
       "indice": "Affrontement contre Méndez et sa tourelle : tire quand sa tête est visible, puis replonge derrière le couvert dès que la tourelle repart. Choisis « Shoot » pour accéder à la finale du penthouse. Une seule source détaille ce passage. Source unique, à confirmer.",
       "chapitre": 5,
       "spoiler": false,
       "verifie": false,
       "titre_en": "Protective Custody",
-      "description_en": "Mission 90 of 91.",
-      "indice_en": "Showdown with Méndez and his turret: fire when his head is visible, then drop back behind cover as soon as the turret spins up again. Pick “Shoot” to reach the penthouse finale. Only one source details this section. Single source, to be confirmed."
+      "description_en": "Mission 90 of 91. ⚠️ Point of no return.",
+      "indice_en": "Showdown with Méndez and his turret: fire when his head is visible, then drop back behind cover as soon as the turret spins up again. Pick “Shoot” to reach the penthouse finale. Only one source details this section. Single source, to be confirmed.",
+      "manquable": true
     },
     {
       "id": "mission-091-the-end-of-the-road",
