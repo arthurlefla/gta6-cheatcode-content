@@ -1,12 +1,12 @@
 {
-  "genere": "2026-12-29T02:10:24.280Z",
+  "genere": "2026-12-29T02:16:39.292Z",
   "codes": [
     {
       "id": "code-joueur-250000",
       "nom": "250 000 $",
       "categorie": "joueur",
       "defi": "Finir l’histoire.",
-      "astuce": "",
+      "astuce": "Pour le saisir : ouvre le téléphone avec Haut sur la croix directionnelle, maintiens L1 et appuie sur R1 (LB et RB sur Xbox), puis entre la combinaison.",
       "saisie_ps5": [
         "haut",
         "droite",
@@ -30,14 +30,15 @@
       "verifie": false,
       "spoiler": false,
       "nom_en": "$250,000",
-      "defi_en": "Complete the story."
+      "defi_en": "Complete the story.",
+      "astuce_en": "To enter it: open the phone with Up on the D-pad, hold L1 and press R1 (LB and RB on Xbox), then enter the combo."
     },
     {
       "id": "code-joueur-concentration",
       "nom": "Concentration illimitée",
       "categorie": "joueur",
       "defi": "Finir l’histoire.",
-      "astuce": "",
+      "astuce": "Pour le saisir : ouvre le téléphone avec Haut sur la croix directionnelle, maintiens L1 et appuie sur R1 (LB et RB sur Xbox), puis entre la combinaison.",
       "saisie_ps5": [
         "bas",
         "haut",
@@ -65,14 +66,15 @@
       "verifie": false,
       "spoiler": false,
       "nom_en": "Unlimited focus",
-      "defi_en": "Complete the story."
+      "defi_en": "Complete the story.",
+      "astuce_en": "To enter it: open the phone with Up on the D-pad, hold L1 and press R1 (LB and RB on Xbox), then enter the combo."
     },
     {
       "id": "code-joueur-alerte",
       "nom": "Augmenter le niveau d’alerte",
       "categorie": "joueur",
       "defi": "Semer 25 fois la police avec 3 étoiles de recherche.",
-      "astuce": "",
+      "astuce": "Pour le saisir : ouvre le téléphone avec Haut sur la croix directionnelle, maintiens L1 et appuie sur R1 (LB et RB sur Xbox), puis entre la combinaison.",
       "saisie_ps5": [
         "gauche",
         "bas",
@@ -94,14 +96,15 @@
       "verifie": false,
       "spoiler": false,
       "nom_en": "Raise Heat Level",
-      "defi_en": "Escape the police 25 times with 3 wanted stars."
+      "defi_en": "Escape the police 25 times with 3 wanted stars.",
+      "astuce_en": "To enter it: open the phone with Up on the D-pad, hold L1 and press R1 (LB and RB on Xbox), then enter the combo."
     },
     {
       "id": "code-joueur-indice-recherche",
       "nom": "Augmenter l’indice de recherche",
       "categorie": "joueur",
       "defi": "Semer 50 fois la police avec 3 étoiles de recherche.",
-      "astuce": "",
+      "astuce": "Pour le saisir : ouvre le téléphone avec Haut sur la croix directionnelle, maintiens L1 et appuie sur R1 (LB et RB sur Xbox), puis entre la combinaison.",
       "saisie_ps5": [
         "gauche",
         "bas",
@@ -123,14 +126,15 @@
       "verifie": false,
       "spoiler": false,
       "nom_en": "Increase wanted level",
-      "defi_en": "Escape the police 50 times with 3 wanted stars."
+      "defi_en": "Escape the police 50 times with 3 wanted stars.",
+      "astuce_en": "To enter it: open the phone with Up on the D-pad, hold L1 and press R1 (LB and RB on Xbox), then enter the combo."
     },
     {
       "id": "code-joueur-gilet",
       "nom": "Gilet pare-balles",
       "categorie": "joueur",
       "defi": "Faire 100 séances de sport.",
-      "astuce": "",
+      "astuce": "Pour le saisir : ouvre le téléphone avec Haut sur la croix directionnelle, maintiens L1 et appuie sur R1 (LB et RB sur Xbox), puis entre la combinaison.",
       "saisie_ps5": [
         "bas",
         "haut",
@@ -158,7 +162,8 @@
       "verifie": false,
       "spoiler": false,
       "nom_en": "Body armor",
-      "defi_en": "Complete 100 workout sessions."
+      "defi_en": "Complete 100 workout sessions.",
+      "astuce_en": "To enter it: open the phone with Up on the D-pad, hold L1 and press R1 (LB and RB on Xbox), then enter the combo."
     },
     {
       "id": "code-joueur-ivre",
@@ -333,7 +338,7 @@
       "nom": "Munitions au maximum",
       "categorie": "combat",
       "defi": "Obtenir 25 médailles de bronze au stand de tir.",
-      "astuce": "",
+      "astuce": "Pour le saisir : ouvre le téléphone avec Haut sur la croix directionnelle, maintiens L1 et appuie sur R1 (LB et RB sur Xbox), puis entre la combinaison.",
       "saisie_ps5": [
         "bas",
         "haut",
@@ -361,14 +366,15 @@
       "verifie": false,
       "spoiler": false,
       "nom_en": "Max ammo",
-      "defi_en": "Earn 25 bronze medals at the shooting range."
+      "defi_en": "Earn 25 bronze medals at the shooting range.",
+      "astuce_en": "To enter it: open the phone with Up on the D-pad, hold L1 and press R1 (LB and RB on Xbox), then enter the combo."
     },
     {
       "id": "code-combat-munitions-infinies",
       "nom": "Munitions infinies",
       "categorie": "combat",
       "defi": "Obtenir 25 médailles d’argent au stand de tir.",
-      "astuce": "",
+      "astuce": "Pour le saisir : ouvre le téléphone avec Haut sur la croix directionnelle, maintiens L1 et appuie sur R1 (LB et RB sur Xbox), puis entre la combinaison.",
       "saisie_ps5": [
         "bas",
         "haut",
@@ -396,14 +402,15 @@
       "verifie": false,
       "spoiler": false,
       "nom_en": "Infinite ammo",
-      "defi_en": "Earn 25 silver medals at the shooting range."
+      "defi_en": "Earn 25 silver medals at the shooting range.",
+      "astuce_en": "To enter it: open the phone with Up on the D-pad, hold L1 and press R1 (LB and RB on Xbox), then enter the combo."
     },
     {
       "id": "code-combat-pas-de-rechargement",
       "nom": "Pas de rechargement",
       "categorie": "combat",
       "defi": "Obtenir 25 médailles d’or au stand de tir.",
-      "astuce": "",
+      "astuce": "Pour le saisir : ouvre le téléphone avec Haut sur la croix directionnelle, maintiens L1 et appuie sur R1 (LB et RB sur Xbox), puis entre la combinaison.",
       "saisie_ps5": [
         "bas",
         "haut",
@@ -431,14 +438,15 @@
       "verifie": false,
       "spoiler": false,
       "nom_en": "No reload",
-      "defi_en": "Earn 25 gold medals at the shooting range."
+      "defi_en": "Earn 25 gold medals at the shooting range.",
+      "astuce_en": "To enter it: open the phone with Up on the D-pad, hold L1 and press R1 (LB and RB on Xbox), then enter the combo."
     },
     {
       "id": "code-combat-force-attaque",
       "nom": "Force d’attaque",
       "categorie": "combat",
       "defi": "Finir l’histoire.",
-      "astuce": "",
+      "astuce": "Pour le saisir : ouvre le téléphone avec Haut sur la croix directionnelle, maintiens L1 et appuie sur R1 (LB et RB sur Xbox), puis entre la combinaison.",
       "saisie_ps5": [
         "bas",
         "haut",
@@ -464,7 +472,8 @@
       "verifie": false,
       "spoiler": false,
       "nom_en": "Attack Force",
-      "defi_en": "Complete the story."
+      "defi_en": "Complete the story.",
+      "astuce_en": "To enter it: open the phone with Up on the D-pad, hold L1 and press R1 (LB and RB on Xbox), then enter the combo."
     },
     {
       "id": "code-combat-balles-explosives",
@@ -712,7 +721,7 @@
       "nom": "Changer la météo",
       "categorie": "monde",
       "defi": "Finir l’histoire.",
-      "astuce": "",
+      "astuce": "Pour le saisir : ouvre le téléphone avec Haut sur la croix directionnelle, maintiens L1 et appuie sur R1 (LB et RB sur Xbox), puis entre la combinaison.",
       "saisie_ps5": [
         "bas",
         "droite",
@@ -734,7 +743,8 @@
       "verifie": false,
       "spoiler": false,
       "nom_en": "Change weather",
-      "defi_en": "Complete the story."
+      "defi_en": "Complete the story.",
+      "astuce_en": "To enter it: open the phone with Up on the D-pad, hold L1 and press R1 (LB and RB on Xbox), then enter the combo."
     },
     {
       "id": "code-monde-avancer-heure",
@@ -3405,7 +3415,8 @@
       "zone_en": "Optional",
       "description_en": "Optional mission. May disappear as the story advances.",
       "titre_en": "Steal the Scooter",
-      "indice_en": "Appears about an in-game day after “Get Shirley’s Rum” and becomes permanently unavailable once “Tourist Trap” starts. Take Peggy’s mobility scooter (you can mislead her, but you have to steal it either way) and drive it through the doorway INTO Shirley’s house to finish."
+      "indice_en": "Appears about an in-game day after “Get Shirley’s Rum” and becomes permanently unavailable once “Tourist Trap” starts. Take Peggy’s mobility scooter (you can mislead her, but you have to steal it either way) and drive it through the doorway INTO Shirley’s house to finish.",
+      "manquable": true
     },
     {
       "id": "mission-opt-c1-pick-up-groceries",
@@ -3489,13 +3500,15 @@
       "region": "histoire",
       "zone": "Optionnelle",
       "description": "Mission optionnelle. Peut disparaître en avançant dans l’histoire.",
-      "indice": "",
+      "indice": "Se ferme au lancement de « Tourist Trap ». Source unique, à confirmer.",
       "chapitre": 1,
       "spoiler": false,
       "verifie": false,
       "zone_en": "Optional",
       "description_en": "Optional mission. May disappear as the story advances.",
-      "titre_en": "Find the Lost Drugs"
+      "titre_en": "Find the Lost Drugs",
+      "manquable": true,
+      "indice_en": "Closes once “Tourist Trap” starts. Single source, to be confirmed."
     },
     {
       "id": "mission-opt-c2-thrillbillies",
@@ -3636,7 +3649,8 @@
       "zone_en": "Optional",
       "description_en": "Optional mission. May disappear as the story advances.",
       "titre_en": "Bad Driver!",
-      "indice_en": "PowerPyx presents it as the Find-Felipe mission: optional, missable, permanently unavailable after “Power Play”. Killing Felipe pays $20,000; sparing him instead unlocks “Collect Felipe’s Gift” (his vehicle). Single source, to be confirmed."
+      "indice_en": "PowerPyx presents it as the Find-Felipe mission: optional, missable, permanently unavailable after “Power Play”. Killing Felipe pays $20,000; sparing him instead unlocks “Collect Felipe’s Gift” (his vehicle). Single source, to be confirmed.",
+      "manquable": true
     },
     {
       "id": "mission-opt-c4-this-is-a-free-call-from",
@@ -5742,14 +5756,14 @@
       "zone_en": "Ruined cabin, Pelican Valley swamp",
       "description": "À la cabane du chasseur (Hunter’s Cabin) de Pelican Valley : le fusil Swamp Bait Akulus est dans la même cabane.",
       "description_en": "At the Hunter’s Cabin in Pelican Valley: the Swamp Bait Akulus is in the same cabin.",
-      "indice": "Dans une cabane en ruine du marais de Pelican Valley. La même cabane abrite aussi le revolver Swamp Bait Akulus : deux armes uniques en un seul arrêt.",
+      "indice": "Dans une cabane en ruine du marais de Pelican Valley. La même cabane abrite aussi le revolver Swamp Bait Akulus : deux armes uniques en un seul arrêt. Le fusil est dehors, sur les planches de la terrasse (les guides divergent sur l’endroit exact).",
       "spoiler": false,
       "verifie": false,
       "pos": {
         "x": 50.4,
         "y": 103.8
       },
-      "indice_en": "In a ruined cabin in the Pelican Valley swamp. The same cabin also holds the Swamp Bait Akulus revolver: two unique weapons in one stop."
+      "indice_en": "In a ruined cabin in the Pelican Valley swamp. The same cabin also holds the Swamp Bait Akulus revolver: two unique weapons in one stop. The rifle is outside, on the deck boards (guides differ on the exact spot)."
     },
     {
       "id": "check-arme-akulus-swamp-bait",
@@ -5761,14 +5775,14 @@
       "zone_en": "Ruined cabin, Pelican Valley swamp",
       "description": "Dans la cabane du chasseur de Pelican Valley, avec le SM-69.",
       "description_en": "Inside the Pelican Valley Hunter’s Cabin, alongside the SM-69.",
-      "indice": "Dans la même cabane en ruine du marais de Pelican Valley que le Cruel Huntsman’s SM-69 : prends les deux d’un coup.",
+      "indice": "Dans la même cabane en ruine du marais de Pelican Valley que le Cruel Huntsman’s SM-69 : prends les deux d’un coup. Il est posé au sol, à l’intérieur du plus grand bâtiment.",
       "spoiler": false,
       "verifie": false,
       "pos": {
         "x": 50.4,
         "y": 103.8
       },
-      "indice_en": "In the same ruined Pelican Valley swamp cabin as the Cruel Huntsman’s SM-69: grab both in one trip."
+      "indice_en": "In the same ruined Pelican Valley swamp cabin as the Cruel Huntsman’s SM-69: grab both in one trip. It lies on the floor inside the larger building."
     },
     {
       "id": "check-arme-type9-conspiracist",
@@ -6033,10 +6047,12 @@
       "zone_en": "Optional",
       "description": "Mission optionnelle. Recensée par le suivi communautaire, à confirmer.",
       "description_en": "Optional mission. Listed by community trackers, to be confirmed.",
-      "indice": "",
+      "indice": "Se ferme au lancement de « Tourist Trap ». Source unique, à confirmer.",
       "chapitre": 1,
       "spoiler": false,
-      "verifie": false
+      "verifie": false,
+      "manquable": true,
+      "indice_en": "Closes once “Tourist Trap” starts. Single source, to be confirmed."
     },
     {
       "id": "mission-opt-c2-check-out-mckittrick-farm",
@@ -6127,10 +6143,12 @@
       "zone_en": "Optional",
       "description": "Mission optionnelle. Recensée par le suivi communautaire, à confirmer.",
       "description_en": "Optional mission. Listed by community trackers, to be confirmed.",
-      "indice": "",
+      "indice": "Va chercher Shayna dès que l’appel ou le sablier apparaît. Les guides ne s’accordent pas sur le moment (chapitre 3 ou 4).",
       "chapitre": 3,
       "spoiler": false,
-      "verifie": false
+      "verifie": false,
+      "manquable": true,
+      "indice_en": "Pick Shayna up as soon as the call or the hourglass appears. Guides disagree on when it triggers (Chapter 3 or 4)."
     },
     {
       "id": "mission-opt-c4-its-a-date",
@@ -8277,6 +8295,253 @@
         "x": 46.8,
         "y": 44.3
       }
+    },
+    {
+      "id": "check-ratable-argent-family-savings",
+      "titre": "Mettre l’argent à l’abri",
+      "titre_en": "Bank your cash",
+      "type": "collection",
+      "region": "histoire",
+      "zone": "Avant Tourist Trap",
+      "zone_en": "Before Tourist Trap",
+      "description": "Tout l’argent qui n’est pas sur Family Savings est perdu en fin de chapitre 1.",
+      "description_en": "All cash outside Family Savings is lost at the end of Chapter 1.",
+      "indice": "Transfère ton argent du chapitre 1 vers BuckMe Family Savings avant de lancer « Tourist Trap ». Source unique, à confirmer.",
+      "indice_en": "Move your Chapter 1 money into BuckMe Family Savings before starting “Tourist Trap”. Single source, to be confirmed.",
+      "total": 1,
+      "requis": 0,
+      "chapitre": 1,
+      "manquable": true,
+      "spoiler": false,
+      "verifie": false
+    },
+    {
+      "id": "check-ratable-vendre-a-donnie",
+      "titre": "Vendre à Donnie",
+      "titre_en": "Sell to Donnie",
+      "type": "collection",
+      "region": "histoire",
+      "zone": "Avant Swamped",
+      "zone_en": "Before Swamped",
+      "description": "Le receleur Donnie n’est plus disponible après la mission Swamped.",
+      "description_en": "Donnie’s fence is gone after the mission Swamped.",
+      "indice": "Vends-lui ce que tu as à vendre avant de lancer « Swamped ». Source unique, à confirmer.",
+      "indice_en": "Sell him what you have before starting “Swamped”. Single source, to be confirmed.",
+      "total": 1,
+      "requis": 0,
+      "chapitre": 1,
+      "manquable": true,
+      "spoiler": false,
+      "verifie": false
+    },
+    {
+      "id": "check-ratable-cartes-starlet-motel",
+      "titre": "Les 3 cartes du Starlet Motel",
+      "titre_en": "The 3 Starlet Motel cards",
+      "type": "collection",
+      "region": "kelly",
+      "zone": "Starlet Motel, Port Gellhorn",
+      "zone_en": "Starlet Motel, Port Gellhorn",
+      "description": "Trois cartes à collectionner dans le motel, perdues avec la chambre après Checking Out.",
+      "description_en": "Three collectible cards in the motel, lost with the room after Checking Out.",
+      "indice": "Victor Maravilla sur le frigo de la cuisine, Vicki au sol dans la salle de bain près de la réception, Bryson Powers dans la buanderie. Source unique, à confirmer.",
+      "indice_en": "Victor Maravilla on the kitchen fridge, Vicki on the bathroom floor by the reception office, Bryson Powers in the laundry room. Single source, to be confirmed.",
+      "total": 1,
+      "requis": 0,
+      "chapitre": 2,
+      "manquable": true,
+      "spoiler": false,
+      "verifie": false
+    },
+    {
+      "id": "check-ratable-magazines-starlet-motel",
+      "titre": "Les 2 magazines du Starlet Motel",
+      "titre_en": "The 2 Starlet Motel magazines",
+      "type": "collection",
+      "region": "kelly",
+      "zone": "Starlet Motel, Port Gellhorn",
+      "zone_en": "Starlet Motel, Port Gellhorn",
+      "description": "Deux magazines à lire avant de quitter le motel.",
+      "description_en": "Two magazines to read before leaving the motel.",
+      "indice": "Un sur le comptoir de la réception, un sur le comptoir de la cafétéria. Source unique, à confirmer.",
+      "indice_en": "One on the reception desk, one on the cafeteria counter. Single source, to be confirmed.",
+      "total": 1,
+      "requis": 0,
+      "chapitre": 2,
+      "manquable": true,
+      "spoiler": false,
+      "verifie": false
+    },
+    {
+      "id": "check-ratable-collier-lucia-linda",
+      "titre": "Le collier de Lucia",
+      "titre_en": "Lucia’s necklace",
+      "type": "collection",
+      "region": "kelly",
+      "zone": "Starlet Motel, Port Gellhorn",
+      "zone_en": "Starlet Motel, Port Gellhorn",
+      "description": "Règle la dette de chambre de Linda pour récupérer le collier de Lucia.",
+      "description_en": "Pay Linda’s room debt to get Lucia’s necklace back.",
+      "indice": "Paie les 900 $ tôt : la note monte à 1 080 $ si Lucia fait des achats avant. Source unique, à confirmer.",
+      "indice_en": "Pay the $900 early: the bill rises to $1,080 if Lucia shops first. Single source, to be confirmed.",
+      "total": 1,
+      "requis": 0,
+      "chapitre": 2,
+      "manquable": true,
+      "spoiler": false,
+      "verifie": false
+    },
+    {
+      "id": "check-ratable-dominator-wyman",
+      "titre": "Faire rugir la Dominator de Wyman",
+      "titre_en": "Rev Wyman’s Dominator",
+      "type": "collection",
+      "region": "kelly",
+      "zone": "Parking du Starlet Motel",
+      "zone_en": "Starlet Motel parking lot",
+      "description": "Une interaction avec la voiture de Wyman, possible seulement tant que tu loges au motel.",
+      "description_en": "An interaction with Wyman’s car, only possible while you stay at the motel.",
+      "indice": "En tant que Lucia, fais monter le moteur de la Dominator sur le parking du motel. Source unique, à confirmer.",
+      "indice_en": "As Lucia, rev the Dominator in the motel parking lot. Single source, to be confirmed.",
+      "total": 1,
+      "requis": 0,
+      "chapitre": 2,
+      "manquable": true,
+      "spoiler": false,
+      "verifie": false
+    },
+    {
+      "id": "check-ratable-pistolet-monty",
+      "titre": "Le pistolet de Monty",
+      "titre_en": "Monty’s pistol",
+      "type": "collection",
+      "region": "histoire",
+      "zone": "Mission The Missing Link",
+      "zone_en": "Mission The Missing Link",
+      "description": "Arme unique, récupérable seulement pendant cette mission.",
+      "description_en": "Unique weapon, only obtainable during this mission.",
+      "indice": "Ramasse-le au sol dans la salle des photos : il n’y a aucun autre moyen de l’avoir. Source unique, à confirmer.",
+      "indice_en": "Take it from the floor of the photo room: there is no other way to get it. Single source, to be confirmed.",
+      "total": 1,
+      "requis": 0,
+      "chapitre": 3,
+      "manquable": true,
+      "spoiler": true,
+      "verifie": false
+    },
+    {
+      "id": "check-ratable-kalinga-gil",
+      "titre": "Le Kalinga .50 de Gil",
+      "titre_en": "Gil’s Kalinga .50",
+      "type": "collection",
+      "region": "histoire",
+      "zone": "Mission Safe Word",
+      "zone_en": "Mission Safe Word",
+      "description": "Le coffre de la mission contient le Kalinga .50 de Gil et 1 500 $.",
+      "description_en": "The mission safe holds Gil’s Kalinga .50 and $1,500.",
+      "indice": "Termine l’exercice de perçage et ouvre le coffre avant de finir la mission. Source unique, à confirmer.",
+      "indice_en": "Finish the practice safecrack and open the safe before the mission ends. Single source, to be confirmed.",
+      "total": 1,
+      "requis": 0,
+      "chapitre": 3,
+      "manquable": true,
+      "spoiler": true,
+      "verifie": false
+    },
+    {
+      "id": "check-ratable-sac-rouge-boobie",
+      "titre": "Le sac rouge de Boobie",
+      "titre_en": "Boobie’s red bag",
+      "type": "collection",
+      "region": "histoire",
+      "zone": "Mission Bricked Up",
+      "zone_en": "Mission Bricked Up",
+      "description": "Sans le sac, tu perds la prime de 3 500 $ et le bonus Professionnel.",
+      "description_en": "Without the bag you lose the $3,500 payout and the Professional bonus.",
+      "indice": "Prends le sac rouge pendant la mission. Source unique, à confirmer.",
+      "indice_en": "Take the red bag during the mission. Single source, to be confirmed.",
+      "total": 1,
+      "requis": 0,
+      "chapitre": 3,
+      "manquable": true,
+      "spoiler": true,
+      "verifie": false
+    },
+    {
+      "id": "check-ratable-ordinateur-bayside",
+      "titre": "L’ordinateur de Bayside",
+      "titre_en": "The Bayside laptop",
+      "type": "collection",
+      "region": "vice-dale",
+      "zone": "Appartement de Bayside",
+      "zone_en": "Bayside apartment",
+      "description": "L’énigme de l’ordinateur mène à une Growler rose. À faire avant la fin du chapitre 3.",
+      "description_en": "The laptop puzzle leads to a pink Growler. Do it before Chapter 3 ends.",
+      "indice": "Déverrouille l’ordinateur de la chambre, puis entre 92665 au Del Rio Boulevard Garage, à La Perle. Source unique, à confirmer.",
+      "indice_en": "Unlock the bedroom laptop, then enter 92665 at the Del Rio Boulevard Garage in La Perle. Single source, to be confirmed.",
+      "total": 1,
+      "requis": 0,
+      "chapitre": 3,
+      "manquable": true,
+      "spoiler": true,
+      "verifie": false
+    },
+    {
+      "id": "check-ratable-post-1010-cheetah",
+      "titre": "La publication 1010 de la Cheetah",
+      "titre_en": "The 1010 Cheetah post",
+      "type": "collection",
+      "region": "histoire",
+      "zone": "Chapitre 3",
+      "zone_en": "Chapter 3",
+      "description": "Une offre à durée limitée : elle expire à la fin du chapitre.",
+      "description_en": "A time-limited offer: it expires when the chapter ends.",
+      "indice": "Réclame-la pendant le chapitre 3. Source unique, à confirmer.",
+      "indice_en": "Claim it during Chapter 3. Single source, to be confirmed.",
+      "total": 1,
+      "requis": 0,
+      "chapitre": 3,
+      "manquable": true,
+      "spoiler": true,
+      "verifie": false
+    },
+    {
+      "id": "check-ratable-kz59-pete",
+      "titre": "Le KZ-59 de Pete",
+      "titre_en": "Pete’s KZ-59",
+      "type": "collection",
+      "region": "histoire",
+      "zone": "Hangar de Pete",
+      "zone_en": "Pete’s hangar",
+      "description": "Arme à prendre pendant le travail de Pete au chapitre 4.",
+      "description_en": "A weapon to take during Pete’s Chapter 4 job.",
+      "indice": "Il est derrière la porte rouge du hangar. Les guides n’ont pas établi s’il reste accessible ensuite. Source unique, à confirmer.",
+      "indice_en": "It is behind the red door in the hangar. Guides have not established whether it stays reachable later. Single source, to be confirmed.",
+      "total": 1,
+      "requis": 0,
+      "chapitre": 4,
+      "manquable": true,
+      "spoiler": true,
+      "verifie": false
+    },
+    {
+      "id": "check-ratable-activites-couple",
+      "titre": "Les activités à deux",
+      "titre_en": "Couple activities",
+      "type": "collection",
+      "region": "histoire",
+      "zone": "Avant Making Gainz",
+      "zone_en": "Before Making Gainz",
+      "description": "Après Making Gainz, Jason et Lucia ne peuvent plus être vus ensemble en public jusqu’à VCIA Takedown.",
+      "description_en": "After Making Gainz, Jason and Lucia cannot be seen together in public until VCIA Takedown.",
+      "indice": "Fais les activités publiques à deux avant de lancer « Making Gainz ». Source unique, à confirmer.",
+      "indice_en": "Do the public couple activities before starting “Making Gainz”. Single source, to be confirmed.",
+      "total": 1,
+      "requis": 0,
+      "chapitre": 4,
+      "manquable": true,
+      "spoiler": true,
+      "verifie": false
     }
   ],
   "regions": [
@@ -37890,6 +38155,27 @@
   ],
   "nouveautes": [
     {
+      "date": "2026-12-29",
+      "titre": "Points de non-retour et 13 nouveaux ratables",
+      "titre_en": "Points of no return and 13 new missables",
+      "texte": "Les cinq missions qui ferment un chapitre sont signalées, avec quoi faire avant. L’écran Ratables gagne 13 entrées : cartes du motel, collier de Lucia, pistolet de Monty, Kalinga .50 de Gil, ordinateur de Bayside. La plupart viennent d’une seule source et restent à confirmer.",
+      "texte_en": "The five missions that close a chapter are flagged, with what to do first. The Missables screen gains 13 entries: motel cards, Lucia’s necklace, Monty’s pistol, Gil’s Kalinga .50, the Bayside laptop. Most come from a single source and are still to be confirmed."
+    },
+    {
+      "date": "2026-12-29",
+      "titre": "Actus : rumeurs GTA Online et dernières nouvelles",
+      "titre_en": "News: GTA Online rumors and the latest headlines",
+      "texte": "Le fil d’actus reprend : cinq rumeurs sur le mode en ligne avec leur source, la version PC, la mise à jour du 8 décembre et le jeu de l’année.",
+      "texte_en": "The news feed is back: five online mode rumors with their source, the PC version, the December 8 update and Game of the Year."
+    },
+    {
+      "date": "2026-12-29",
+      "titre": "Codes : comment les saisir",
+      "titre_en": "Cheats: how to enter them",
+      "texte": "Les fiches de codes expliquent la manipulation : téléphone avec Haut, L1 maintenu puis R1 (LB et RB sur Xbox), puis la combinaison.",
+      "texte_en": "Cheat sheets now explain the input: phone with Up, hold L1 then R1 (LB and RB on Xbox), then the combo."
+    },
+    {
       "date": "2026-12-26",
       "titre": "Les 61 codes de triche ont leur combinaison",
       "titre_en": "All 61 cheat codes now have their inputs",
@@ -38002,12 +38288,70 @@
       "genre": "rumeur"
     },
     {
+      "date": "2026-12-29",
+      "titre": "Une version PC au premier trimestre 2027 ?",
+      "titre_en": "A PC version in early 2027?",
+      "texte": "Des sources anonymes évoquent le premier trimestre 2027 et Nexus Mods prépare déjà un concours de mods. Rockstar n’a annoncé ni version PC, ni date, ni configuration.",
+      "texte_en": "Anonymous sources mention the first quarter of 2027 and Nexus Mods is already preparing a modding contest. Rockstar has announced no PC version, no date and no system requirements.",
+      "genre": "rumeur"
+    },
+    {
+      "date": "2026-12-29",
+      "titre": "Jeu croisé et « lingots d’or » repérés dans les fichiers Xbox",
+      "titre_en": "Crossplay and “Gold Bars” spotted in the Xbox files",
+      "texte": "Un fouilleur de données dit avoir trouvé des mentions de jeu croisé et de « Gold Bars » liées au mode en ligne. Ni Rockstar ni Microsoft ne confirment.",
+      "texte_en": "A dataminer says he found mentions of crossplay and “Gold Bars” tied to the online mode. Neither Rockstar nor Microsoft confirms it.",
+      "genre": "rumeur"
+    },
+    {
+      "date": "2026-12-29",
+      "titre": "Un réglage caché pour réduire le vignettage",
+      "titre_en": "A hidden setting to reduce vignetting",
+      "texte": "Un fouilleur de données a trouvé une option « Reduce Vignetting » absente du menu. Rockstar pourrait l’activer depuis ses serveurs, sans mise à jour à télécharger.",
+      "texte_en": "A dataminer found a “Reduce Vignetting” option that is not in the menu. Rockstar could switch it on from its servers, with no update to download.",
+      "genre": "rumeur",
+      "lien": "https://rockstarintel.com/hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-complaint/"
+    },
+    {
+      "date": "2026-12-27",
+      "titre": "Moins d’un joueur PS5 sur cinq a fini l’histoire",
+      "titre_en": "Fewer than 1 in 5 PS5 players have finished the story",
+      "texte": "Sur 166 720 joueurs suivis par PSNProfiles, 19,75 % ont le trophée de la dernière mission, plus de cinq semaines après la sortie.",
+      "texte_en": "Out of 166,720 players tracked by PSNProfiles, 19.75% hold the trophy for the final mission, more than five weeks after launch.",
+      "genre": "presse",
+      "lien": "https://www.gtaboom.com/fewer-than-1-in-5-tracked-ps5-players-have-finished-gta-6-more-than-five-weeks-after-launch-c0f9"
+    },
+    {
+      "date": "2026-12-19",
+      "titre": "Pas de nouveau correctif ni d’événement de fin d’année",
+      "titre_en": "No new patch and no holiday event",
+      "texte": "Aucune mise à jour depuis le 8 décembre et aucun événement de Noël annoncé pour GTA VI : la neige et les cadeaux concernent GTA Online et Red Dead Online.",
+      "texte_en": "No update since December 8 and no holiday event announced for GTA VI: the snow and gifts are for GTA Online and Red Dead Online.",
+      "genre": "presse"
+    },
+    {
       "date": "2026-12-10",
       "titre": "Du contenu post-lancement pour mars 2027 ?",
       "titre_en": "Post-launch content coming March 2027?",
       "texte": "Plusieurs médias rapportent qu'une première vague de contenu post-lancement arriverait en mars 2027. Rockstar n'a rien officialisé pour l'instant.",
       "texte_en": "Several outlets report that a first wave of post-launch content could land in March 2027. Rockstar hasn't confirmed anything yet.",
       "genre": "rumeur"
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "GTA VI élu jeu de l’année aux Game Awards",
+      "titre_en": "GTA VI named Game of the Year at The Game Awards",
+      "texte": "Le jeu a remporté le prix du jeu de l’année lors de la cérémonie du 10 décembre.",
+      "texte_en": "The game won Game of the Year at the December 10 ceremony.",
+      "genre": "presse"
+    },
+    {
+      "date": "2026-12-08",
+      "titre": "Mise à jour du 8 décembre : trois missions débloquées",
+      "titre_en": "December 8 update: three missions unblocked",
+      "texte": "Le correctif répare Fully Catered, Power Play et The Cartel Heist, qui bloquaient de nombreux joueurs, et ajuste la sauvegarde automatique.",
+      "texte_en": "The patch fixes Fully Catered, Power Play and The Cartel Heist, which blocked many players, and adjusts autosave.",
+      "genre": "officiel"
     },
     {
       "date": "2026-12-06",
