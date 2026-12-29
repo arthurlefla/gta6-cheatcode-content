@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-26T22:29:38.131Z",
+  "genere": "2026-12-29T01:43:26.877Z",
   "codes": [
     {
       "id": "code-joueur-250000",
@@ -37957,6 +37957,46 @@
     }
   ],
   "actus": [
+    {
+      "date": "2026-12-29",
+      "titre": "GTA Online : un lancement à l’été 2027 ou plus tard ?",
+      "titre_en": "GTA Online: a launch in summer 2027 or later?",
+      "texte": "Selon un article de Kotaku qui cite plusieurs sources, le mode en ligne arriverait environ six mois après la sortie du jeu, peut-être d’abord en bêta comme Red Dead Online. Rockstar n’a annoncé ni date ni calendrier.",
+      "texte_en": "According to a Kotaku report quoting several sources, the online mode would arrive about six months after the game, maybe as a beta first like Red Dead Online. Rockstar has announced no date and no roadmap.",
+      "genre": "rumeur"
+    },
+    {
+      "date": "2026-12-29",
+      "titre": "GTA Online : métiers, maisons et animaux, façon jeu de rôle ?",
+      "titre_en": "GTA Online: jobs, homes and pets, roleplay style?",
+      "texte": "Plusieurs fuites décrivent un système de vie proche des serveurs de jeu de rôle. Seul fait établi : Rockstar a racheté en 2023 l’équipe derrière FiveM. Aucune liste de fonctions n’est officielle.",
+      "texte_en": "Several leaks describe a lifestyle system close to roleplay servers. The one established fact: Rockstar bought the team behind FiveM in 2023. No feature list is official.",
+      "genre": "rumeur"
+    },
+    {
+      "date": "2026-12-29",
+      "titre": "GTA Online : des sessions de 64 à 100 joueurs ?",
+      "titre_en": "GTA Online: sessions of 64 to 100 players?",
+      "texte": "Des fuites parlent de sessions à 64, 96 voire 100 joueurs, contre 32 aujourd’hui, avec jeu croisé PS5 et Xbox. Un brevet de Take-Two sur la fusion de sessions va dans ce sens mais ne donne aucun chiffre, et des documents judiciaires citent encore 32 joueurs.",
+      "texte_en": "Leaks mention sessions of 64, 96 or even 100 players, up from 32 today, with PS5 and Xbox crossplay. A Take-Two patent on merging sessions points that way but gives no number, and court papers still mention 32 players.",
+      "genre": "rumeur"
+    },
+    {
+      "date": "2026-12-29",
+      "titre": "GTA Online vendu à part, 39,99 $ ?",
+      "titre_en": "GTA Online sold separately for $39.99?",
+      "texte": "Une liste virale publiée sur X le 3 décembre affirme que le mode en ligne serait vendu seul dès le premier jour. Rien ne vient de Rockstar ni de Take-Two.",
+      "texte_en": "A viral list posted on X on December 3 claims the online mode would be sold on its own from day one. Nothing comes from Rockstar or Take-Two.",
+      "genre": "rumeur"
+    },
+    {
+      "date": "2026-12-29",
+      "titre": "GTA Online le 1er mai 2027 : une date sans source",
+      "titre_en": "GTA Online on May 1, 2027: a date with no source",
+      "texte": "La même liste virale donne le 1er mai 2027. Le compte ne cite aucune preuve, la date tombe un samedi et pourrait désigner une annonce plutôt qu’une sortie.",
+      "texte_en": "The same viral list gives May 1, 2027. The account shows no proof, the date falls on a Saturday and it may point to an announcement, not a release.",
+      "genre": "rumeur"
+    },
     {
       "date": "2026-12-10",
       "titre": "Du contenu post-lancement pour mars 2027 ?",
