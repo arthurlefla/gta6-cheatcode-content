@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-30T17:48:09.465Z",
+  "genere": "2026-12-30T19:10:15.939Z",
   "codes": [
     {
       "id": "code-joueur-250000",
@@ -8572,6 +8572,41 @@
       "description_en": "The vault opens when you shoot its handle, with no armored truck to wait for. Found on December 29. Players report $80,000 to over $100,000. Only works at this branch for now, and may be patched at any time.",
       "indice": "À emporter : un fusil d’assaut ou une mitraillette avec silencieux (les pistolets ne suffisent pas). Un guide cite aussi le Snap Gun et le brouilleur de sachets de teinture.\n1. Va à la petite Fleeca d’Ocean Beach. La grande Fleeca du même quartier ne marche pas.\n2. Entre par la porte de derrière et occupe-toi des gardes proches.\n3. Dans la salle du coffre, place-toi à droite de la porte, contre le mur.\n4. Tire sur le coin haut ou bas de la poignée et continue : chaque tir pousse un peu la porte, jusqu’à l’ouverture complète.\n5. Vide le coffre. Le butin peut dépasser la capacité du sac, viens à deux si possible.\nL’alarme n’est pas neutralisée : la police arrive dès que tu prends l’argent, prévois ta fuite.\nLes retours sont inégaux, tout le monde n’y arrive pas. Un joueur dit l’avoir fait dès le chapitre 3, alors que les coffres ne s’ouvrent normalement qu’au chapitre 4.\nNon testé par nos soins.",
       "indice_en": "Bring: a suppressed assault rifle or SMG (pistols are not enough). One guide also lists the Snap Gun and the Dye Pack Jammer.\n1. Go to the small Fleeca in Ocean Beach. The large Fleeca in the same area does not work.\n2. Get in by the back door and deal with the nearby guards.\n3. In the vault room, stand to the right of the door, against the wall.\n4. Shoot the upper or lower corner of the handle and keep firing: each shot pushes the door a little, until it is fully open.\n5. Empty the vault. The loot can exceed the bag’s capacity, so come with your partner if you can.\nThe alarm is not disabled: the police come as soon as you grab the cash, so plan your escape.\nReports are mixed, not everyone gets it to work. One player says they did it as early as Chapter 3, while vaults normally open only in Chapter 4.\nNot tested by us.",
+      "total": 1,
+      "requis": 0,
+      "spoiler": false,
+      "verifie": false
+    },
+    {
+      "id": "check-astuce-glitch-echelle-yasmani",
+      "titre": "Glitch de l’échelle chez Yasmani",
+      "titre_en": "Yasmani’s ladder glitch",
+      "type": "collection",
+      "region": "vice-dale",
+      "zone": "Tropik Haze, Little Cuba",
+      "zone_en": "Tropik Haze, Little Cuba",
+      "description": "Sur le toit de la boutique de Yasmani, ramasser le sac de butin puis descendre l’échelle aussitôt fait grimper sa valeur. Le receleur est juste en dessous. Deux guides parlent d’environ 200 000 $ par cycle. Dit fonctionnel après la mise à jour du 8 décembre, peut être corrigé à tout moment.",
+      "description_en": "On the roof of Yasmani’s shop, picking up the stash bag and going straight down the ladder pushes its value up. The fence is right below. Two guides give about $200,000 per cycle. Said to work after the December 8 update, and may be patched at any time.",
+      "indice": "Il faut : avoir atteint le chapitre 3 (Yasmani devient receleur), un sac avec des billets marqués ou des bijoux, un véhicule haut (pick-up ou van). Fais une sauvegarde manuelle avant.\n1. Gare le véhicule contre la boutique Tropik Haze, monte dessus puis sur le toit, et trouve l’échelle.\n2. Place-toi à côté de l’échelle, tourné vers la gauche. Roue d’armes (L1 ou LB), onglet Objets, maintiens Rond ou B pour lâcher le sac.\n3. Mets-toi dos à l’échelle, regarde le sac et ramasse-le (Triangle ou Y).\n4. Dès que le sac passe sur l’épaule, tourne-toi vers l’échelle et descends. Vérifie la valeur, puis recommence.\n5. Vers 200 000 à 300 000 $, laisse le sac sur le toit, descends et vends chez Yasmani. La première vente paie peu : remonte, refais une duplication, relâche le sac et revends.\nN’insiste pas une fois la limite atteinte, la valeur peut redescendre.\nNon testé par nos soins.",
+      "indice_en": "You need: Chapter 3 reached (Yasmani becomes a fence), a bag with marked bills or jewelry, a tall vehicle (pickup or van). Make a manual save first.\n1. Park the vehicle against the Tropik Haze shop, climb onto it, then onto the roof, and find the ladder.\n2. Stand beside the ladder, facing left. Weapon wheel (L1 or LB), Items tab, hold Circle or B to drop the bag.\n3. Turn your back to the ladder, look at the bag and pick it up (Triangle or Y).\n4. As soon as the bag swings onto the shoulder, turn to the ladder and climb down. Check the value, then repeat.\n5. Around $200,000 to $300,000, leave the bag on the roof, climb down and sell at Yasmani’s. The first sale pays little: go back up, duplicate once more, drop the bag and sell again.\nDo not push past the limit, the value can go back down.\nNot tested by us.",
+      "total": 1,
+      "requis": 0,
+      "chapitre": 3,
+      "spoiler": false,
+      "verifie": false
+    },
+    {
+      "id": "check-astuce-glitch-banque-sinfrontera",
+      "titre": "Entrer dans la Sinfrontera National Bank",
+      "titre_en": "Getting inside Sinfrontera National Bank",
+      "type": "collection",
+      "region": "vice-dale",
+      "zone": "Tequesta, Vice City",
+      "zone_en": "Tequesta, Vice City",
+      "description": "Un pick-up et un changement de personnage font passer Jason à travers les portes vitrées de la banque fermée. Environ 10 000 $ en billets marqués par coffre de bureau d’après les joueurs. La grande chambre forte reste fermée. Un guide le dit fonctionnel après la mise à jour du 8 décembre.",
+      "description_en": "A pickup and a character switch push Jason through the glass doors of the closed bank. About $10,000 in marked bills per office safe according to players. The main vault stays locked. One guide says it works after the December 8 update.",
+      "indice": "Il faut : Jason et Lucia ensemble en exploration libre, un pick-up sans treuil à l’avant, un Snap Gun, des sacs vides. Fais une sauvegarde manuelle avant.\n1. Va à l’entrée latérale aux grandes portes vitrées (l’entrée principale est en travaux).\n2. Recule le pick-up vers les portes en laissant juste la place pour Jason.\n3. Place Jason entre le hayon et la vitre, puis ouvre le hayon pour le coincer.\n4. Passe sur Lucia, puis reviens sur Jason : il doit être à l’intérieur. Sinon, fais reculer le pick-up par Lucia, ou éloigne-la avant de revenir sur Jason.\n5. Fouille guichets, bureaux et coffres. Ouvre les portes au Snap Gun, sans tirer ni forcer, pour ne pas alerter la police.\nPour sortir : sans indice de recherche, sauvegarde puis recharge, tu réapparais dehors.\nLes sources divergent sur la période : un guide dit avant ou après « The Cartel Heist », un autre dit que la banque n’est plus accessible après sa deuxième mission.\nNon testé par nos soins.",
+      "indice_en": "You need: Jason and Lucia together in free roam, a pickup with no front winch, a Snap Gun, empty bags. Make a manual save first.\n1. Go to the side entrance with the large glass doors (the main entrance is under construction).\n2. Reverse the pickup toward the doors, leaving just enough room for Jason.\n3. Put Jason between the tailgate and the glass, then open the tailgate to pin him.\n4. Switch to Lucia, then back to Jason: he should be inside. If not, have Lucia reverse the pickup, or move her away before switching back.\n5. Search the counters, offices and safes. Open doors with the Snap Gun, without shooting or forcing them, so the police are not alerted.\nTo get out: with no wanted level, save then reload, you respawn outside.\nSources differ on timing: one guide says before or after “The Cartel Heist”, another says the bank is closed for good after its second mission.\nNot tested by us.",
       "total": 1,
       "requis": 0,
       "spoiler": false,
@@ -38188,6 +38223,13 @@
     }
   ],
   "nouveautes": [
+    {
+      "date": "2026-12-30",
+      "titre": "Deux autres glitchs d’argent",
+      "titre_en": "Two more money glitches",
+      "texte": "L’échelle sur le toit de Yasmani et l’entrée dans la Sinfrontera National Bank ont chacune leur fiche pas à pas dans la checklist, à côté du hot dog et du coffre de la Fleeca. Aucune n’est testée par nos soins, et une mise à jour peut les corriger.",
+      "texte_en": "The ladder on Yasmani’s roof and the way into Sinfrontera National Bank each get a step by step sheet in the checklist, next to the hot dog and the Fleeca vault. None is tested by us, and an update can fix them."
+    },
     {
       "date": "2026-12-30",
       "titre": "Le glitch du coffre de la Fleeca",
