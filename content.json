@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-30T17:32:18.892Z",
+  "genere": "2026-12-30T17:48:09.465Z",
   "codes": [
     {
       "id": "code-joueur-250000",
@@ -8555,6 +8555,23 @@
       "description_en": "A stash bag that gains value every time you pick it up, solo. Players report going from $8,400 to $227,800 in two and a half minutes. Still works after the December 8 update according to several guides, and may be patched at any time.",
       "indice": "Avant : fais une sauvegarde manuelle et garde un seul sac de butin rempli (billets marqués, bijoux ou drogue).\n1. Va à Emerald Springs, au nord du comté de Kelly. Entre par l’entrée principale et prends le chemin de gauche vers l’eau.\n2. Au stand Chihuahua Hotdogs, près du Sky Ride, achète deux hot dogs à 4 $ pièce. Ne les mange pas.\n3. Fais demi-tour, passe le guichet du Sky Ride et monte la rampe en bois.\n4. Enjambe la rambarde du petit triangle clôturé et tiens-toi dos à la rambarde que tu viens de passer.\n5. Roue d’objets, onglet Objets : maintiens Rond (PS5) ou B (Xbox) pour lâcher le sac derrière toi.\n6. Sans bouger les pieds, tourne seulement la caméra vers le sac et ramasse-le avec Triangle ou Y.\nRéussi si le sac saute directement sur ton dos, sans animation : sa valeur a augmenté. Si le personnage se penche, c’est raté, décale-toi un peu et recommence.\nArrête dès que la valeur ne monte plus : au-delà de la limite elle peut baisser ou retomber. Vends, puis repars avec un nouveau sac. Yasmani, à Little Cuba, rachète bijoux et billets marqués (à partir du chapitre 3).\nNon testé par nos soins.",
       "indice_en": "Before: make a manual save and carry a single filled stash bag (marked bills, jewelry or narcotics).\n1. Go to Emerald Springs, at the north end of Kelly County. Use the main entrance and take the path on the left toward the water.\n2. At the Chihuahua Hotdogs stand, near the Sky Ride, buy two hot dogs at $4 each. Do not eat them.\n3. Turn around, walk past the Sky Ride ticket booth and go up the wooden ramp.\n4. Climb over the railing into the small fenced triangle and stand with your back to the railing you just crossed.\n5. Item wheel, Items tab: hold Circle (PS5) or B (Xbox) to drop the bag behind you.\n6. Without moving your feet, turn only the camera toward the bag and pick it up with Triangle or Y.\nIt worked if the bag jumps straight onto your back with no animation: its value went up. If the character bends down, it failed, shuffle a little and try again.\nStop as soon as the value stops rising: past the limit it can drop or reset. Sell, then start again with a new bag. Yasmani, in Little Cuba, buys jewelry and marked bills (from Chapter 3).\nNot tested by us.",
+      "total": 1,
+      "requis": 0,
+      "spoiler": false,
+      "verifie": false
+    },
+    {
+      "id": "check-astuce-glitch-coffre-fleeca",
+      "titre": "Glitch du coffre de la Fleeca",
+      "titre_en": "Fleeca vault glitch",
+      "type": "collection",
+      "region": "vice-dale",
+      "zone": "Petite Fleeca, Ocean Beach",
+      "zone_en": "Small Fleeca, Ocean Beach",
+      "description": "Le coffre s’ouvre en tirant sur sa poignée, sans attendre le fourgon blindé. Découvert le 29 décembre. Des joueurs rapportent 80 000 à plus de 100 000 $. Ne fonctionne que dans cette agence pour l’instant, et peut être corrigé à tout moment.",
+      "description_en": "The vault opens when you shoot its handle, with no armored truck to wait for. Found on December 29. Players report $80,000 to over $100,000. Only works at this branch for now, and may be patched at any time.",
+      "indice": "À emporter : un fusil d’assaut ou une mitraillette avec silencieux (les pistolets ne suffisent pas). Un guide cite aussi le Snap Gun et le brouilleur de sachets de teinture.\n1. Va à la petite Fleeca d’Ocean Beach. La grande Fleeca du même quartier ne marche pas.\n2. Entre par la porte de derrière et occupe-toi des gardes proches.\n3. Dans la salle du coffre, place-toi à droite de la porte, contre le mur.\n4. Tire sur le coin haut ou bas de la poignée et continue : chaque tir pousse un peu la porte, jusqu’à l’ouverture complète.\n5. Vide le coffre. Le butin peut dépasser la capacité du sac, viens à deux si possible.\nL’alarme n’est pas neutralisée : la police arrive dès que tu prends l’argent, prévois ta fuite.\nLes retours sont inégaux, tout le monde n’y arrive pas. Un joueur dit l’avoir fait dès le chapitre 3, alors que les coffres ne s’ouvrent normalement qu’au chapitre 4.\nNon testé par nos soins.",
+      "indice_en": "Bring: a suppressed assault rifle or SMG (pistols are not enough). One guide also lists the Snap Gun and the Dye Pack Jammer.\n1. Go to the small Fleeca in Ocean Beach. The large Fleeca in the same area does not work.\n2. Get in by the back door and deal with the nearby guards.\n3. In the vault room, stand to the right of the door, against the wall.\n4. Shoot the upper or lower corner of the handle and keep firing: each shot pushes the door a little, until it is fully open.\n5. Empty the vault. The loot can exceed the bag’s capacity, so come with your partner if you can.\nThe alarm is not disabled: the police come as soon as you grab the cash, so plan your escape.\nReports are mixed, not everyone gets it to work. One player says they did it as early as Chapter 3, while vaults normally open only in Chapter 4.\nNot tested by us.",
       "total": 1,
       "requis": 0,
       "spoiler": false,
@@ -38173,6 +38190,13 @@
   "nouveautes": [
     {
       "date": "2026-12-30",
+      "titre": "Le glitch du coffre de la Fleeca",
+      "titre_en": "The Fleeca vault glitch",
+      "texte": "La méthode pour ouvrir le coffre de la petite Fleeca d’Ocean Beach sans fourgon blindé est détaillée dans la checklist, avec ses limites. Elle n’est pas testée par nos soins et peut être corrigée par une mise à jour.",
+      "texte_en": "The method to open the vault of the small Ocean Beach Fleeca without the armored truck is detailed in the checklist, with its limits. It is not tested by us and may be fixed by an update."
+    },
+    {
+      "date": "2026-12-30",
       "titre": "Le glitch d’argent du hot dog",
       "titre_en": "The hot dog money glitch",
       "texte": "La méthode qui circule depuis le 28 décembre est détaillée pas à pas dans la checklist, avec les signes de réussite et quand s’arrêter. Elle n’est pas testée par nos soins et peut être corrigée par une mise à jour.",
@@ -38271,6 +38295,14 @@
     }
   ],
   "actus": [
+    {
+      "date": "2026-12-30",
+      "titre": "Un coffre de banque s’ouvre en tirant sur sa poignée",
+      "titre_en": "A bank vault opens when you shoot its handle",
+      "texte": "Depuis le 29 décembre, des joueurs ouvrent le coffre de la petite Fleeca d’Ocean Beach sans attendre le fourgon blindé, en tirant sur la poignée. GameRant dit l’avoir testé avec succès, d’autres sites rapportent des résultats inégaux. L’alarme se déclenche quand même. La méthode est dans la checklist.",
+      "texte_en": "Since December 29, players have been opening the vault of the small Ocean Beach Fleeca without waiting for the armored truck, by shooting the handle. GameRant says it tested it successfully, other outlets report mixed results. The alarm still goes off. The method is in the checklist.",
+      "genre": "presse"
+    },
     {
       "date": "2026-12-30",
       "titre": "Un nouveau glitch d’argent passe par un stand de hot dogs",
