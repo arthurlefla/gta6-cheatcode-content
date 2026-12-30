@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-29T02:16:39.292Z",
+  "genere": "2026-12-30T17:32:18.892Z",
   "codes": [
     {
       "id": "code-joueur-250000",
@@ -8541,6 +8541,23 @@
       "chapitre": 4,
       "manquable": true,
       "spoiler": true,
+      "verifie": false
+    },
+    {
+      "id": "check-astuce-glitch-hot-dog",
+      "titre": "Glitch d’argent du hot dog",
+      "titre_en": "Hot dog money glitch",
+      "type": "collection",
+      "region": "kelly",
+      "zone": "Emerald Springs, comté de Kelly",
+      "zone_en": "Emerald Springs, Kelly County",
+      "description": "Un sac de butin qui prend de la valeur à chaque fois qu’on le ramasse, en solo. Des joueurs rapportent être passés de 8 400 $ à 227 800 $ en deux minutes et demie. Fonctionne encore après la mise à jour du 8 décembre d’après plusieurs guides, peut être corrigé à tout moment.",
+      "description_en": "A stash bag that gains value every time you pick it up, solo. Players report going from $8,400 to $227,800 in two and a half minutes. Still works after the December 8 update according to several guides, and may be patched at any time.",
+      "indice": "Avant : fais une sauvegarde manuelle et garde un seul sac de butin rempli (billets marqués, bijoux ou drogue).\n1. Va à Emerald Springs, au nord du comté de Kelly. Entre par l’entrée principale et prends le chemin de gauche vers l’eau.\n2. Au stand Chihuahua Hotdogs, près du Sky Ride, achète deux hot dogs à 4 $ pièce. Ne les mange pas.\n3. Fais demi-tour, passe le guichet du Sky Ride et monte la rampe en bois.\n4. Enjambe la rambarde du petit triangle clôturé et tiens-toi dos à la rambarde que tu viens de passer.\n5. Roue d’objets, onglet Objets : maintiens Rond (PS5) ou B (Xbox) pour lâcher le sac derrière toi.\n6. Sans bouger les pieds, tourne seulement la caméra vers le sac et ramasse-le avec Triangle ou Y.\nRéussi si le sac saute directement sur ton dos, sans animation : sa valeur a augmenté. Si le personnage se penche, c’est raté, décale-toi un peu et recommence.\nArrête dès que la valeur ne monte plus : au-delà de la limite elle peut baisser ou retomber. Vends, puis repars avec un nouveau sac. Yasmani, à Little Cuba, rachète bijoux et billets marqués (à partir du chapitre 3).\nNon testé par nos soins.",
+      "indice_en": "Before: make a manual save and carry a single filled stash bag (marked bills, jewelry or narcotics).\n1. Go to Emerald Springs, at the north end of Kelly County. Use the main entrance and take the path on the left toward the water.\n2. At the Chihuahua Hotdogs stand, near the Sky Ride, buy two hot dogs at $4 each. Do not eat them.\n3. Turn around, walk past the Sky Ride ticket booth and go up the wooden ramp.\n4. Climb over the railing into the small fenced triangle and stand with your back to the railing you just crossed.\n5. Item wheel, Items tab: hold Circle (PS5) or B (Xbox) to drop the bag behind you.\n6. Without moving your feet, turn only the camera toward the bag and pick it up with Triangle or Y.\nIt worked if the bag jumps straight onto your back with no animation: its value went up. If the character bends down, it failed, shuffle a little and try again.\nStop as soon as the value stops rising: past the limit it can drop or reset. Sell, then start again with a new bag. Yasmani, in Little Cuba, buys jewelry and marked bills (from Chapter 3).\nNot tested by us.",
+      "total": 1,
+      "requis": 0,
+      "spoiler": false,
       "verifie": false
     }
   ],
@@ -38155,6 +38172,13 @@
   ],
   "nouveautes": [
     {
+      "date": "2026-12-30",
+      "titre": "Le glitch d’argent du hot dog",
+      "titre_en": "The hot dog money glitch",
+      "texte": "La méthode qui circule depuis le 28 décembre est détaillée pas à pas dans la checklist, avec les signes de réussite et quand s’arrêter. Elle n’est pas testée par nos soins et peut être corrigée par une mise à jour.",
+      "texte_en": "The method going around since December 28 is detailed step by step in the checklist, with the signs of success and when to stop. It is not tested by us and may be fixed by an update."
+    },
+    {
       "date": "2026-12-29",
       "titre": "Points de non-retour et 13 nouveaux ratables",
       "titre_en": "Points of no return and 13 new missables",
@@ -38247,6 +38271,14 @@
     }
   ],
   "actus": [
+    {
+      "date": "2026-12-30",
+      "titre": "Un nouveau glitch d’argent passe par un stand de hot dogs",
+      "titre_en": "A new money glitch runs on a hot dog stand",
+      "texte": "À Emerald Springs, deux hot dogs et un coin de terrasse suffisent à faire grimper la valeur d’un sac de butin, en solo. Plusieurs sites le disent fonctionnel après la mise à jour du 8 décembre. Rockstar pourrait le corriger au prochain patch. La méthode pas à pas est dans la checklist.",
+      "texte_en": "At Emerald Springs, two hot dogs and a corner of a deck are enough to push up the value of a stash bag, solo. Several outlets say it works after the December 8 update. Rockstar could fix it in the next patch. The step by step method is in the checklist.",
+      "genre": "presse"
+    },
     {
       "date": "2026-12-29",
       "titre": "GTA Online : un lancement à l’été 2027 ou plus tard ?",
