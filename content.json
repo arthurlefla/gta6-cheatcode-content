@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-30T19:10:15.939Z",
+  "genere": "2026-12-31T02:28:44.264Z",
   "codes": [
     {
       "id": "code-joueur-250000",
@@ -6578,8 +6578,8 @@
       "zone_en": "Tout l'État",
       "description": "Système de lien entre Jason et Lucia : SMS, rencards, balades main dans la main, repas, shopping, salle de sport, billard et sorties (plage, kayak, plongée, zoo selon les sources). Négliger la relation la dégrade ; la romance est optionnelle (le partenariat criminel continue). Les sources divergent sur la possibilité d'une vraie rupture.",
       "description_en": "Jason-Lucia bond system: texting, dates, hand-in-hand walks, meals, shopping, gym, pool and outings (beach, kayak, diving, zoo per sources). Neglecting the relationship degrades it; romance is optional (the criminal partnership continues). Sources disagree on whether a real breakup is possible.",
-      "indice": "Appeler/texter l'autre personnage pour proposer une activité à deux ; accepter ses invitations. En jouer un fait vivre sa routine à l'autre. Liste exhaustive des types de rencards à relever en jeu.",
-      "indice_en": "Call/text the other character to propose a shared activity; accept their invites. While you play one, the other lives their own routine. Full list of date types to capture in-game.",
+      "indice": "Appeler/texter l'autre personnage pour proposer une activité à deux ; accepter ses invitations. En jouer un fait vivre sa routine à l'autre. Liste exhaustive des types de rencards à relever en jeu.\nChangements discrets rapportés fin décembre 2026 (dataminer Tex2, repris par plusieurs sites, absents des notes de patch et non confirmés par Rockstar) :\n• Beaucoup d’activités à deux rapportent moins de points.\n• La relation se dégrade après 3 heures en jeu au lieu de 6.\n• Le compteur se met en pause à la maison, et prendre des nouvelles le remet à zéro.\n• Sauter du temps, en dormant ou pendant une mission, peut coûter 5 points.\nEn pratique : prends des nouvelles plus souvent, enchaîne les activités, et évite de dormir juste pour faire passer le temps.",
+      "indice_en": "Call/text the other character to propose a shared activity; accept their invites. While you play one, the other lives their own routine. Full list of date types to capture in-game.\nQuiet changes reported in late December 2026 (dataminer Tex2, relayed by several outlets, absent from the patch notes and not confirmed by Rockstar):\n• Many shared activities give fewer points.\n• The bond decays after 3 in-game hours instead of 6.\n• The timer pauses at home, and checking in resets it.\n• Skipping time, by sleeping or during a mission, can cost 5 points.\nIn practice: check in more often, stack activities, and avoid sleeping just to pass the time.",
       "spoiler": false,
       "verifie": false
     },
@@ -38224,6 +38224,13 @@
   ],
   "nouveautes": [
     {
+      "date": "2026-12-31",
+      "titre": "Relation Jason et Lucia : les changements discrets",
+      "titre_en": "Jason and Lucia’s relationship: the quiet changes",
+      "texte": "La fiche de la relation liste les quatre changements rapportés par un dataminer après la dernière mise à jour, et quoi faire pour ne pas perdre de points. Ils ne sont pas confirmés par Rockstar.",
+      "texte_en": "The relationship sheet lists the four changes reported by a dataminer after the latest update, and what to do to avoid losing points. They are not confirmed by Rockstar."
+    },
+    {
       "date": "2026-12-30",
       "titre": "Deux autres glitchs d’argent",
       "titre_en": "Two more money glitches",
@@ -38337,6 +38344,14 @@
     }
   ],
   "actus": [
+    {
+      "date": "2026-12-30",
+      "titre": "La relation Jason et Lucia aurait été durcie en silence",
+      "titre_en": "Jason and Lucia’s relationship was reportedly made harder, quietly",
+      "texte": "D’après le dataminer Tex2, la dernière mise à jour a réduit les points gagnés par les activités à deux et fait passer le délai de dégradation de 6 heures en jeu à 3. Rien de tout cela ne figure dans les notes de patch, et Rockstar n’a rien confirmé. Le détail est dans la fiche de la relation.",
+      "texte_en": "According to dataminer Tex2, the latest update cut the points earned from shared activities and dropped the decay timer from 6 in-game hours to 3. None of it is in the patch notes, and Rockstar has confirmed nothing. Details are in the relationship sheet.",
+      "genre": "rumeur"
+    },
     {
       "date": "2026-12-30",
       "titre": "Un coffre de banque s’ouvre en tirant sur sa poignée",
