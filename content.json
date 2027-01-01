@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-31T02:28:44.264Z",
+  "genere": "2027-01-01T15:19:43.695Z",
   "codes": [
     {
       "id": "code-joueur-250000",
@@ -8607,6 +8607,40 @@
       "description_en": "A pickup and a character switch push Jason through the glass doors of the closed bank. About $10,000 in marked bills per office safe according to players. The main vault stays locked. One guide says it works after the December 8 update.",
       "indice": "Il faut : Jason et Lucia ensemble en exploration libre, un pick-up sans treuil à l’avant, un Snap Gun, des sacs vides. Fais une sauvegarde manuelle avant.\n1. Va à l’entrée latérale aux grandes portes vitrées (l’entrée principale est en travaux).\n2. Recule le pick-up vers les portes en laissant juste la place pour Jason.\n3. Place Jason entre le hayon et la vitre, puis ouvre le hayon pour le coincer.\n4. Passe sur Lucia, puis reviens sur Jason : il doit être à l’intérieur. Sinon, fais reculer le pick-up par Lucia, ou éloigne-la avant de revenir sur Jason.\n5. Fouille guichets, bureaux et coffres. Ouvre les portes au Snap Gun, sans tirer ni forcer, pour ne pas alerter la police.\nPour sortir : sans indice de recherche, sauvegarde puis recharge, tu réapparais dehors.\nLes sources divergent sur la période : un guide dit avant ou après « The Cartel Heist », un autre dit que la banque n’est plus accessible après sa deuxième mission.\nNon testé par nos soins.",
       "indice_en": "You need: Jason and Lucia together in free roam, a pickup with no front winch, a Snap Gun, empty bags. Make a manual save first.\n1. Go to the side entrance with the large glass doors (the main entrance is under construction).\n2. Reverse the pickup toward the doors, leaving just enough room for Jason.\n3. Put Jason between the tailgate and the glass, then open the tailgate to pin him.\n4. Switch to Lucia, then back to Jason: he should be inside. If not, have Lucia reverse the pickup, or move her away before switching back.\n5. Search the counters, offices and safes. Open doors with the Snap Gun, without shooting or forcing them, so the police are not alerted.\nTo get out: with no wanted level, save then reload, you respawn outside.\nSources differ on timing: one guide says before or after “The Cartel Heist”, another says the bank is closed for good after its second mission.\nNot tested by us.",
+      "total": 1,
+      "requis": 0,
+      "spoiler": false,
+      "verifie": false
+    },
+    {
+      "id": "check-secret-armurerie-bluegrass",
+      "titre": "L’armurerie secrète de Bluegrass",
+      "titre_en": "The secret armory in Bluegrass",
+      "type": "collection",
+      "region": "vice-dale",
+      "zone": "Bluegrass, sud du comté de Vice-Dale",
+      "zone_en": "Bluegrass, South Vice-Dale County",
+      "description": "Un hangar fermé par une grande porte coulissante bleue, sur un chantier sous un pont ferroviaire. À l’intérieur : fusils, pistolets-mitrailleurs, pistolets, un fusil à pompe, des couteaux, des grenades et un gilet pare-balles noir, gratuits. D’après GameRant, qui dit l’avoir testé, les armes réapparaissent chaque jour et la porte reste ouverte.",
+      "description_en": "A hangar closed by a large blue sliding door, on a construction site under a railroad bridge. Inside: rifles, SMGs, pistols, a shotgun, knives, grenades and black body armor, all free. According to GameRant, which says it tested it, the weapons respawn every day and the door stays open.",
+      "indice": "1. Va dans le quartier de Bluegrass, au sud du comté de Vice-Dale, et cherche le chantier avec un hangar sous le pont ferroviaire.\n2. Colle-toi à la grande porte coulissante bleue, avec Jason ou Lucia.\n3. Passe de l’un à l’autre plusieurs fois de suite, jusqu’à ce que la porte s’ouvre.\n4. Ramasse tout. Armes citées : KZ-59, Duke 556, VF-G1, M306 TMR, VF5, PD-90, Schlamm DW-9, Girardi Super 400, Schlamm DRX, Duke 1922, Kalinga .50, plus couteaux, grenades et gilet pare-balles noir.\n5. Reviens le lendemain en jeu : les armes seraient de nouveau là.\nLa porte pourrait ne pas s’ouvrir pendant le chapitre 4. Des joueurs parlent aussi de la forcer avec un chariot élévateur, GameRant n’a pas réussi. Personne ne sait si le lieu est lié à une mission. Une mise à jour peut corriger l’astuce.\nNon testé par nos soins.",
+      "indice_en": "1. Go to the Bluegrass area, in South Vice-Dale County, and look for the construction site with a hangar under the railroad bridge.\n2. Stand right against the large blue sliding door, as Jason or Lucia.\n3. Switch between the two several times in a row until the door opens.\n4. Grab everything. Weapons listed: KZ-59, Duke 556, VF-G1, M306 TMR, VF5, PD-90, Schlamm DW-9, Girardi Super 400, Schlamm DRX, Duke 1922, Kalinga .50, plus knives, grenades and black body armor.\n5. Come back the next in-game day: the weapons are said to be back.\nThe door may not open during Chapter 4. Some players also mention forcing it with a forklift, GameRant could not reproduce that. Nobody knows if the place is tied to a mission. An update may fix the trick.\nNot tested by us.",
+      "total": 1,
+      "requis": 0,
+      "spoiler": false,
+      "verifie": false
+    },
+    {
+      "id": "check-secret-centre-arnaque-ambrosia",
+      "titre": "Le centre d’appels d’arnaque d’Ambrosia",
+      "titre_en": "The scam call center in Ambrosia",
+      "type": "collection",
+      "region": "kelly",
+      "zone": "Ambrosia, comté de Kelly",
+      "zone_en": "Ambrosia, Kelly County",
+      "description": "Un bureau caché rempli de box avec ordinateurs, téléphones et casques, montré fin décembre par la chaîne GTA VI Centre. Au mur, des photos de « top targets », toutes des personnes âgées, et un tableau qui semble compter les gains des employés. Aucune mission connue, rien à ramasser.",
+      "description_en": "A hidden office full of cubicles with computers, phones and headsets, shown in late December by the GTA VI Centre channel. On the wall, photos of “top targets”, all elderly people, and a whiteboard that seems to tally employee earnings. No known mission, nothing to loot.",
+      "indice": "Le lieu est à Ambrosia. Les articles ne donnent ni le bâtiment ni la façon d’entrer : il faut suivre la vidéo de GTA VI Centre.\nÀ regarder sur place :\n1. Les rangées de box, avec des dizaines de téléphones portables.\n2. Le mur des « top targets ».\n3. La photo marquée « BEWARE! », la seule qui montre un personnage plus jeune.\n4. Le tableau des gains.\nLe bureau est vide, rien n’y est interactif, et ni Jason ni Lucia ne commentent l’endroit. Les joueurs pensent qu’il explique les appels indésirables que reçoit Lucia, ou qu’il servira dans une extension. Ce ne sont que des suppositions.\nNon testé par nos soins.",
+      "indice_en": "The place is in Ambrosia. The articles give neither the building nor the way in: follow the GTA VI Centre video.\nWhat to look at once inside:\n1. The rows of cubicles, with dozens of cellphones.\n2. The wall of “top targets”.\n3. The photo marked “BEWARE!”, the only one showing a younger character.\n4. The earnings whiteboard.\nThe office is empty, nothing in it is interactive, and neither Jason nor Lucia comments on the place. Players think it explains the spam calls Lucia gets, or that it will be used in an expansion. Those are only guesses.\nNot tested by us.",
       "total": 1,
       "requis": 0,
       "spoiler": false,
@@ -38224,6 +38258,13 @@
   ],
   "nouveautes": [
     {
+      "date": "2027-01-01",
+      "titre": "Deux lieux cachés de plus",
+      "titre_en": "Two more hidden places",
+      "texte": "L’armurerie secrète de Bluegrass, qui s’ouvre en changeant de personnage devant la porte, et le centre d’appels d’arnaque d’Ambrosia ont chacun leur fiche dans la checklist. Aucune n’est testée par nos soins.",
+      "texte_en": "The secret armory in Bluegrass, which opens when you switch characters at the door, and the scam call center in Ambrosia each get a sheet in the checklist. Neither is tested by us."
+    },
+    {
       "date": "2026-12-31",
       "titre": "Relation Jason et Lucia : les changements discrets",
       "titre_en": "Jason and Lucia’s relationship: the quiet changes",
@@ -38344,6 +38385,14 @@
     }
   ],
   "actus": [
+    {
+      "date": "2027-01-01",
+      "titre": "Un centre d’appels d’arnaque caché à Ambrosia",
+      "titre_en": "A hidden scam call center in Ambrosia",
+      "texte": "La chaîne GTA VI Centre a montré un bureau caché à Ambrosia : des box, des dizaines de téléphones et un mur de « top targets », toutes des personnes âgées. Aucune mission n’y est liée pour l’instant. Les joueurs y voient l’origine des appels indésirables de Lucia, sans preuve. La fiche est dans la checklist.",
+      "texte_en": "The GTA VI Centre channel showed a hidden office in Ambrosia: cubicles, dozens of phones and a wall of “top targets”, all elderly people. No mission is tied to it for now. Players see it as the source of Lucia’s spam calls, without proof. The sheet is in the checklist.",
+      "genre": "presse"
+    },
     {
       "date": "2026-12-30",
       "titre": "La relation Jason et Lucia aurait été durcie en silence",
